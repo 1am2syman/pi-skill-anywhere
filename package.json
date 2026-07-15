@@ -1,0 +1,34 @@
+{
+  "name": "pi-skill-anywhere",
+  "version": "1.0.0",
+  "description": "Inline /skill autocomplete anywhere in the Pi prompt editor",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "coding-agent", "skills", "autocomplete"],
+  "license": "MIT",
+  "author": "1am2syman",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1am2syman/pi-skill-anywhere.git"
+  },
+  "pi": {
+    "extensions": ["./extensions/skill-anywhere.ts"],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "smoke": "node scripts/smoke-test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.80.7",
+    "@earendil-works/pi-tui": "0.80.7",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
